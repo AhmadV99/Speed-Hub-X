@@ -7,7 +7,7 @@ local Games = {
   [10563114921] = "570e906c9c01e841f979d51152994c52", -- Steal An Egg
   [10766972131] = "a2b3faed78bebfe5c0d7fb0f123c22f2", -- Throw Food For Animals
   [10769671316] = "12cef9ed226d73a83b98e67092aa96fa", -- Survive Your Ideas
-  [10774764208] = "12cef9ed226d73a83b98e67092aa96fa", -- Anime Pixel Legends
+  [10774764208] = "f60532f7e15a391f033dbb91d676d118", -- Anime Pixel Legends
 }
 
 return Games
